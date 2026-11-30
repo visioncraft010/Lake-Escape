@@ -56,7 +56,7 @@ export default function VesselPage() {
         {/* Feature Vessel Image */}
         <div className="relative aspect-[16/9] sm:aspect-[21/9] rounded-3xl overflow-hidden bg-[#1A0F0A] shadow-xl border border-[#2C1A10]/10">
           <Image
-            src="/images/boat/Front View.JPG"
+            src="/images/boat/Front View.webp"
             alt="Lake Escape floating catamaran front view"
             fill
             className="object-cover"

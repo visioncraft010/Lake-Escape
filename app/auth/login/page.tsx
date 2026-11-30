@@ -179,7 +179,7 @@ function LoginForm() {
         <div className="text-center space-y-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/media/logo-light-bg.png"
+            src="/media/logo-light-bg.webp"
             alt="Lake Escape"
             className="w-[100px] h-auto mx-auto mb-3 object-contain"
           />

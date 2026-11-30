@@ -42,7 +42,7 @@ export function HomeManifesto() {
             overflow: "hidden",
           }}>
             <Image
-              src="/images/views/lake-view.JPG"
+              src="/images/views/lake-view.webp"
               alt="Tehri Lake panoramic view"
               fill
               className="object-cover"

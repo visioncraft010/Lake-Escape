@@ -62,7 +62,7 @@ export function HomeCharter() {
           <div className="lg:col-span-6 grid grid-cols-2 gap-3 sm:gap-4 anim-entry-right">
             <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#1A0F0A]">
               <Image
-                src="/images/rooms/suite-room/Suite Room Interior - 1.JPG"
+                src="/images/rooms/suite-room/Suite Room Interior - 1.webp"
                 alt="Presidential Suite Interior"
                 fill
                 className="object-cover"
@@ -73,7 +73,7 @@ export function HomeCharter() {
             <div className="space-y-3 sm:space-y-4">
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#1A0F0A]">
                 <Image
-                  src="/images/views/sunset-sailing.JPG"
+                  src="/images/views/sunset-sailing.webp"
                   alt="Speedboat Transfer at Sunset"
                   fill
                   className="object-cover"
@@ -83,7 +83,7 @@ export function HomeCharter() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#1A0F0A]">
                 <Image
-                  src="/images/views/lake-view.JPG"
+                  src="/images/views/lake-view.webp"
                   alt="Tehri Lake Mountain Gorge"
                   fill
                   className="object-cover"

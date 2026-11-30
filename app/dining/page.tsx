@@ -45,7 +45,7 @@ export default function DiningPage() {
         {/* Hero Feature Image */}
         <div className="relative aspect-[16/9] sm:aspect-[21/9] rounded-3xl overflow-hidden bg-[#1A0F0A] shadow-xl border border-[#2C1A10]/10">
           <Image
-            src="/images/dining/day.JPG"
+            src="/images/dining/day.webp"
             alt="Lake Escape dining on the open deck"
             fill
             className="object-cover"

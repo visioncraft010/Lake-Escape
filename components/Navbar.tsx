@@ -12,56 +12,56 @@ const menuItems = [
     title: "Staterooms",
     subtitle: "Four Bespoke Overwater Sanctuaries",
     href: "/rooms",
-    image: "/images/rooms/suite-room/Suite Room Interior - 1.JPG",
+    image: "/images/rooms/suite-room/Suite Room Interior - 1.webp",
     eyebrow: "Only 4 Suites"
   },
   {
     title: "Hire My Boat",
     subtitle: "Private 85ft Vessel Charter (Up to 12 Guests)",
     href: "/boat-experience",
-    image: "/images/views/sunset-sailing.JPG",
+    image: "/images/views/sunset-sailing.webp",
     eyebrow: "₹80,000 / night"
   },
   {
     title: "Gastronomie",
     subtitle: "Bow Deck Tasting Table & Wood-Fired Himalayan Cuisine",
     href: "/dining",
-    image: "/images/dining/day.JPG",
+    image: "/images/dining/day.webp",
     eyebrow: "Private Chef"
   },
   {
     title: "Skydeck & Lounge",
     subtitle: "360° Open Air Sun Lounge & Alpine Stargazing",
     href: "/experiences",
-    image: "/images/rooftop/Rooftop - 1.JPG",
+    image: "/images/rooftop/Rooftop - 1.webp",
     eyebrow: "Panoramic Views"
   },
   {
     title: "Curated Experiences",
     subtitle: "Speedboat Coves, Sunset Sailing & Mountain Yoga",
     href: "/experiences",
-    image: "/images/views/view 1.JPG",
+    image: "/images/views/view 1.webp",
     eyebrow: "Daily Included"
   },
   {
     title: "The Vessel",
     subtitle: "85ft Naval Architecture & Silent Hybrid Solar Propulsion",
     href: "/vessel",
-    image: "/media/boat-cutout.png",
+    image: "/media/boat-cutout.webp",
     eyebrow: "Zero Decibel Cruise"
   },
   {
     title: "Cinematic Gallery",
     subtitle: "Visual Journey Across Tehri Lake",
     href: "/gallery",
-    image: "/images/views/lake-view.JPG",
+    image: "/images/views/lake-view.webp",
     eyebrow: "Full Collection"
   },
   {
     title: "Transit & Contact",
     subtitle: "Koti Colony Jetty, Tehri Lake, Uttarakhand",
     href: "/contact",
-    image: "/images/views/laser show.JPG",
+    image: "/images/views/laser show.webp",
     eyebrow: "Concierge"
   }
 ];
@@ -82,6 +82,11 @@ export function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // Close menu automatically when navigating to another route
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
   // Lock body scroll when menu is open (Kube style)
   useEffect(() => {
@@ -107,7 +112,7 @@ export function Navbar() {
         <div className="max-w-[1360px] mx-auto px-[10px] flex items-center justify-between gap-4">
           
           {/* Left: Brand Logo */}
-          <Link href="/" className="flex items-center shrink-0 group">
+          <Link href="/" onClick={() => setOpen(false)} className="flex items-center shrink-0 group">
             <div className="relative w-[95px] h-[34px] sm:w-[100px] sm:h-[36px]">
               <Image
                 src={media.logoBlackFull}
@@ -123,6 +128,7 @@ export function Navbar() {
           <nav className="hidden xl:flex items-center gap-7">
             <Link
               href="/rooms"
+              onClick={() => setOpen(false)}
               className={`text-[13px] font-medium tracking-normal transition-colors duration-200 ${
                 pathname === "/rooms"
                   ? "text-[#1A0F0A] font-semibold border-b-2 border-[#1A0F0A] pb-0.5"
@@ -133,6 +139,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/boat-experience"
+              onClick={() => setOpen(false)}
               className={`text-[13px] font-medium tracking-normal transition-colors duration-200 ${
                 pathname === "/boat-experience"
                   ? "text-[#1A0F0A] font-semibold border-b-2 border-[#1A0F0A] pb-0.5"
@@ -143,6 +150,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/dining"
+              onClick={() => setOpen(false)}
               className={`text-[13px] font-medium tracking-normal transition-colors duration-200 ${
                 pathname === "/dining"
                   ? "text-[#1A0F0A] font-semibold border-b-2 border-[#1A0F0A] pb-0.5"
@@ -153,6 +161,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/experiences"
+              onClick={() => setOpen(false)}
               className={`text-[13px] font-medium tracking-normal transition-colors duration-200 ${
                 pathname === "/experiences"
                   ? "text-[#1A0F0A] font-semibold border-b-2 border-[#1A0F0A] pb-0.5"
@@ -163,6 +172,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/vessel"
+              onClick={() => setOpen(false)}
               className={`text-[13px] font-medium tracking-normal transition-colors duration-200 ${
                 pathname === "/vessel"
                   ? "text-[#1A0F0A] font-semibold border-b-2 border-[#1A0F0A] pb-0.5"
@@ -173,6 +183,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/gallery"
+              onClick={() => setOpen(false)}
               className={`text-[13px] font-medium tracking-normal transition-colors duration-200 ${
                 pathname === "/gallery"
                   ? "text-[#1A0F0A] font-semibold border-b-2 border-[#1A0F0A] pb-0.5"
@@ -189,6 +200,7 @@ export function Navbar() {
             {/* Stateroom Quick Finder */}
             <Link
               href="/rooms"
+              onClick={() => setOpen(false)}
               className="hidden md:flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5EFEB] text-[#5A3D2C] hover:text-[#1A0F0A] hover:bg-[#E6DCCE] text-xs font-medium transition-colors"
             >
               <Search size={14} className="text-[#8C6747]" />
@@ -198,6 +210,7 @@ export function Navbar() {
             {/* Guest Portal */}
             <Link
               href="/profile"
+              onClick={() => setOpen(false)}
               className="hidden sm:flex items-center gap-1.5 text-xs font-medium text-[#5A3D2C] hover:text-[#1A0F0A] px-2 py-1 transition-colors"
             >
               <User size={15} />
@@ -207,6 +220,7 @@ export function Navbar() {
             {/* Book Stay Button (High Contrast White on Dark) */}
             <Link
               href="/booking"
+              onClick={() => setOpen(false)}
               className="btn-brown text-xs py-2.5 px-5 font-semibold tracking-wide"
             >
               <Calendar size={13} />

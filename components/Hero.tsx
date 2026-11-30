@@ -35,7 +35,7 @@ export function Hero() {
           loop
           playsInline
           preload="metadata"
-          poster="/images/views/lake-view.JPG"
+          poster="/images/views/lake-view.webp"
           className="hidden sm:block absolute inset-0 w-full h-full object-cover opacity-85"
         >
           <source src="/media/hero-desktop-compressed.mp4" type="video/mp4" />
@@ -49,7 +49,7 @@ export function Hero() {
           loop
           playsInline
           preload="metadata"
-          poster="/images/views/lake-view.JPG"
+          poster="/images/views/lake-view.webp"
           className="block sm:hidden absolute inset-0 w-full h-full object-cover opacity-85"
         >
           <source src="/media/hero-mobile-compressed.mp4" type="video/mp4" />

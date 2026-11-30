@@ -141,7 +141,7 @@ export default function BoatExperiencePage() {
           
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/rooms/suite-room/Suite Room Interior - 1.JPG"
+              src="/images/rooms/suite-room/Suite Room Interior - 1.webp"
               alt="Luxury Boat Experience"
               fill
               className="object-cover opacity-35"

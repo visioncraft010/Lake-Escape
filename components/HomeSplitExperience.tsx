@@ -25,7 +25,7 @@ export function HomeSplitExperience() {
             className="lg:col-span-7 relative min-h-[380px] sm:min-h-[480px] lg:min-h-[560px] bg-[#1A0F0A] overflow-hidden rounded-2xl sm:rounded-3xl cursor-pointer group anim-entry-left"
           >
             <Image
-              src="/images/rooftop/Rooftop - 1.JPG"
+              src="/images/rooftop/Rooftop - 1.webp"
               alt="Lake Escape Rooftop Sun Lounge"
               fill
               className="object-cover group-hover:scale-103 transition-transform duration-700"

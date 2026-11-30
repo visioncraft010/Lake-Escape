@@ -13,7 +13,7 @@ export function DiningSection() {
       {/* Background Ambience Image */}
       <div className="absolute inset-0 w-full h-full">
         <Image
-          src="/images/rooms/suite-room/interior-2.jpg"
+          src="/images/rooms/suite-room/interior-2.webp"
           alt="Floating Lake Dining Experience"
           fill
           className="object-cover object-center opacity-40 animate-kenburns"

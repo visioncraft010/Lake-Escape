@@ -69,7 +69,7 @@ export function BoatParallax() {
         ref={waterRef}
         className="absolute inset-0 z-0 opacity-25"
         style={{
-          backgroundImage: "url('/images/views/lake-view.JPG')",
+          backgroundImage: "url('/images/views/lake-view.webp')",
           backgroundSize: "cover",
           backgroundPosition: "center"
         }}

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Lake Escape | Floating Luxury on Tehri Lake",
     description: "A cinematic floating luxury hotel on Tehri Lake, Uttarakhand.",
-    images: ["/media/lake-escape-boat-1.png"]
+    images: ["/media/lake-escape-boat-1.webp"]
   },
   twitter: {
     card: "summary_large_image"

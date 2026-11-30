@@ -41,8 +41,7 @@ function RegisterForm() {
   const [idTypeNumber, setIdTypeNumber] = useState("");
   const [specialPreferences, setSpecialPreferences] = useState("");
 
-  // Verification States
-  const [phoneVerified, setPhoneVerified] = useState(false);
+  // Verification States (Email OTP via Resend — free & instant)
   const [emailVerified, setEmailVerified] = useState(false);
 
   // OTP Verification Modal State
@@ -177,9 +176,7 @@ function RegisterForm() {
         return;
       }
 
-      if (activeOtpModal === "phone") {
-        setPhoneVerified(true);
-      } else {
+      if (activeOtpModal === "email") {
         setEmailVerified(true);
       }
 
@@ -203,8 +200,13 @@ function RegisterForm() {
     e.preventDefault();
     setGlobalError("");
 
-    if (!phoneVerified || !emailVerified) {
-      setGlobalError("Please verify both your mobile number and email before registering.");
+    if (!emailVerified) {
+      setGlobalError("Please verify your email address before registering.");
+      return;
+    }
+
+    if (!phone || phone.length < 10) {
+      setGlobalError("Please enter a valid 10-digit mobile number.");
       return;
     }
 
@@ -278,7 +280,7 @@ function RegisterForm() {
         <div className="text-center space-y-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/media/logo-light-bg.png"
+            src="/media/logo-light-bg.webp"
             alt="Lake Escape"
             className="w-[100px] h-auto mx-auto mb-3 object-contain"
           />
@@ -335,57 +337,28 @@ function RegisterForm() {
             </div>
           </div>
 
-          {/* 2. Mobile Number + Inline Verification Button */}
+          {/* 2. Mobile Number */}
           <div className="space-y-1.5">
             <div className="flex items-center justify-between">
               <label className="block text-[10px] font-bold uppercase tracking-wider text-[#8C6747]">
                 Mobile Number *
               </label>
-              {phoneVerified ? (
-                <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700">
-                  <CheckCircle2 size={12} />
-                  <span>Verified</span>
-                </span>
-              ) : (
-                <span className="text-[10px] text-[#5A3D2C]/60">Verification Required</span>
-              )}
+              <span className="text-[10px] text-[#5A3D2C]/60">For Booking & Concierge Updates</span>
             </div>
 
-            <div className="flex gap-2">
-              <div className="relative flex-1 flex items-center">
-                <span className="absolute left-3.5 text-[#5A3D2C]/60 text-xs font-semibold">
-                  +91
-                </span>
-                <input
-                  type="tel"
-                  required
-                  disabled={phoneVerified}
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, ""))}
-                  placeholder="9876543210"
-                  maxLength={10}
-                  className="w-full pl-12 pr-4 py-3 bg-[#FBF9F5] border border-[#2C1A10]/15 rounded-xl text-xs font-semibold text-[#1A0F0A] outline-none transition focus:border-[#1A0F0A] focus:bg-white disabled:bg-emerald-50/50 disabled:border-emerald-300"
-                />
-              </div>
-
-              {!phoneVerified ? (
-                <button
-                  type="button"
-                  onClick={() => handleTriggerOtp("phone")}
-                  disabled={otpLoading || phone.length < 10}
-                  className="px-4 py-2.5 rounded-xl bg-[#1A0F0A] hover:bg-[#2C1A10] text-white text-xs font-bold uppercase tracking-wider transition cursor-pointer disabled:opacity-40 shrink-0"
-                >
-                  Verify
-                </button>
-              ) : (
-                <button
-                  type="button"
-                  onClick={() => setPhoneVerified(false)}
-                  className="px-3 py-2.5 rounded-xl bg-[#F5EFEB] hover:bg-[#E6DCCE] text-[#5A3D2C] text-[11px] font-semibold transition"
-                >
-                  Change
-                </button>
-              )}
+            <div className="relative flex items-center">
+              <span className="absolute left-3.5 text-[#5A3D2C]/60 text-xs font-semibold">
+                +91
+              </span>
+              <input
+                type="tel"
+                required
+                value={phone}
+                onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, ""))}
+                placeholder="9876543210"
+                maxLength={10}
+                className="w-full pl-12 pr-4 py-3 bg-[#FBF9F5] border border-[#2C1A10]/15 rounded-xl text-xs font-semibold text-[#1A0F0A] outline-none transition focus:border-[#1A0F0A] focus:bg-white"
+              />
             </div>
           </div>
 
@@ -661,16 +634,16 @@ function RegisterForm() {
           </div>
 
           {/* Verification requirement warning */}
-          {(!phoneVerified || !emailVerified) && (
+          {!emailVerified && (
             <p className="text-[11px] text-[#8C6747] text-center pt-1 font-medium">
-              * Please verify both Mobile and Email with the 6-digit codes to enable registration.
+              * Please verify your Email with the 6-digit code to enable registration.
             </p>
           )}
 
           {/* Complete Register Button */}
           <button
             type="submit"
-            disabled={!phoneVerified || !emailVerified || registerLoading}
+            disabled={!emailVerified || registerLoading}
             className="btn-brown w-full py-3.5 text-xs font-bold uppercase tracking-wider shadow-md mt-2 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-40"
           >
             <span>{registerLoading ? "Registering Sanctuary Account..." : "Register & Book Stays"}</span>

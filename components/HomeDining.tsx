@@ -9,8 +9,8 @@ export function HomeDining() {
   const { openLightbox } = useLightbox();
 
   const diningGallery = [
-    { src: "/images/dining/day.JPG", title: "Open-Air Bow Deck Tasting Table", category: "Dining", description: "Fresh morning breakfasts and lunch on the water." },
-    { src: "/images/dining/night.JPG", title: "Candlelit Night Deck Service", category: "Dining", description: "Wood-fired trout and mountain dinner under the stars." }
+    { src: "/images/dining/day.webp", title: "Open-Air Bow Deck Tasting Table", category: "Dining", description: "Fresh morning breakfasts and lunch on the water." },
+    { src: "/images/dining/night.webp", title: "Candlelit Night Deck Service", category: "Dining", description: "Wood-fired trout and mountain dinner under the stars." }
   ];
 
   return (
@@ -58,7 +58,7 @@ export function HomeDining() {
             className="lg:col-span-7 relative min-h-[340px] sm:min-h-[440px] bg-[#1A0F0A] overflow-hidden rounded-2xl sm:rounded-3xl cursor-pointer group anim-entry-right"
           >
             <Image
-              src="/images/dining/day.JPG"
+              src="/images/dining/day.webp"
               alt="Floating Deck Dining Experience"
               fill
               className="object-cover group-hover:scale-103 transition-transform duration-700"

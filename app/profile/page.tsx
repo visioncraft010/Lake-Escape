@@ -204,7 +204,7 @@ export default function GuestPortalPage() {
           <div className="space-y-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/media/logo-light-bg.png"
+              src="/media/logo-light-bg.webp"
               alt="Lake Escape"
               className="w-[100px] h-auto mx-auto mb-4 object-contain"
             />

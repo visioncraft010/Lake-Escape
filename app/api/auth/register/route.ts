@@ -34,25 +34,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Database not connected" }, { status: 503 });
     }
 
-    // 1. Verify that Phone was verified via OTP
-    const phoneRecord = await prisma.otpVerification.findFirst({
-      where: {
-        target: cleanPhone,
-        type: "PHONE",
-        purpose: "SIGNUP",
-        verified: true,
-      },
-      orderBy: { createdAt: "desc" },
-    });
-
-    if (!phoneRecord) {
-      return NextResponse.json(
-        { error: "Mobile number has not been verified. Please verify your mobile number with the OTP code first." },
-        { status: 400 }
-      );
-    }
-
-    // 2. Verify that Email was verified via OTP
+    // 1. Verify that Email was verified via OTP
     const emailRecord = await prisma.otpVerification.findFirst({
       where: {
         target: cleanEmail,
@@ -90,7 +72,7 @@ export async function POST(req: Request) {
       data: {
         name: cleanName,
         phone: cleanPhone,
-        phoneVerified: true,
+        phoneVerified: false,
         email: cleanEmail,
         emailVerified: true,
         passwordHash,

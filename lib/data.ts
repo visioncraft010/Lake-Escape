@@ -3,34 +3,34 @@ export const media = {
   heroVideoMobile: "/media/hero-mobile-compressed.mp4",
   heroVideoFallback: "/media/header-video-1.mp4",
   speedboatVideo: "/media/showreel.mp4",
-  boatOne: "/images/rooms/suite-room/Suite Room Interior - 1.JPG",
-  boatTwo: "/images/rooftop/Rooftop - 1.JPG",
-  sunset: "/images/views/sunset-sailing.JPG",
-  boatTopdown: "/media/boat-topdown-horizontal.png",
-  boatCutout: "/media/boat-cutout.png",
-  logoWhite: "/media/logo-dark-bg.png",
-  logoBlack: "/media/logo-light-bg.png",
-  logoWhiteFull: "/media/logo-dark-bg.png",
-  logoBlackFull: "/media/logo-light-bg.png",
+  boatOne: "/images/rooms/suite-room/Suite Room Interior - 1.webp",
+  boatTwo: "/images/rooftop/Rooftop - 1.webp",
+  sunset: "/images/views/sunset-sailing.webp",
+  boatTopdown: "/media/boat-topdown-horizontal.webp",
+  boatCutout: "/media/boat-cutout.webp",
+  logoWhite: "/media/logo-dark-bg.webp",
+  logoBlack: "/media/logo-light-bg.webp",
+  logoWhiteFull: "/media/logo-dark-bg.webp",
+  logoBlackFull: "/media/logo-light-bg.webp",
   
   // Skydeck & Starlight Lounge Collection
   skydeckGallery: [
-    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.JPG",
-    "/images/Skydeck and Starlight Lounge/Sky deck & Starlight Lounge_1.JPG",
-    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_2.JPG",
-    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_3.JPG",
-    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_4.jpg",
-    "/images/Skydeck and Starlight Lounge/Top View.JPG"
+    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.webp",
+    "/images/Skydeck and Starlight Lounge/Sky deck & Starlight Lounge_1.webp",
+    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_2.webp",
+    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_3.webp",
+    "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_4.webp",
+    "/images/Skydeck and Starlight Lounge/Top View.webp"
   ],
 
   // Rooftop Collection
   rooftopGallery: [
-    "/images/roof top/Rooftop - 1.JPG",
-    "/images/roof top/Rooftop - 2.JPG",
-    "/images/roof top/rooftop-bottom-1.JPG",
-    "/images/roof top/rooftop-bottom-2.JPG",
-    "/images/roof top/rooftop-bottom-3.JPG",
-    "/images/roof top/rooftop-bottom-4.JPG"
+    "/images/roof top/Rooftop - 1.webp",
+    "/images/roof top/Rooftop - 2.webp",
+    "/images/roof top/rooftop-bottom-1.webp",
+    "/images/roof top/rooftop-bottom-2.webp",
+    "/images/roof top/rooftop-bottom-3.webp",
+    "/images/roof top/rooftop-bottom-4.webp"
   ]
 };
 
@@ -74,18 +74,18 @@ export const rooms: RoomData[] = [
     category: "Deluxe Lakefront Suite",
     price: 18999,
     memberPrice: 17200,
-    image: "/images/rooms/room-1/Room - interior - 1.JPG",
+    image: "/images/rooms/room-1/Room - interior - 1.webp",
     gallery: [
-      "/images/rooms/room-1/Room - interior - 1.JPG",
-      "/images/rooms/room-1/Room - interior - 2.JPG",
-      "/images/rooms/room-1/Room - interior - 3.JPG",
-      "/images/rooms/room-1/Room - interior - 4.JPG",
-      "/images/rooms/room-1/Balcony - 1.JPG",
-      "/images/rooms/room-1/Balcony - 2.JPG",
-      "/images/rooms/room-1/Washroom -1.JPG",
-      "/images/rooms/room-1/Washroom -2.JPG",
-      "/images/rooms/room-1/Washroom -3.JPG",
-      "/images/rooms/room-1/Washroom -4.JPG"
+      "/images/rooms/room-1/Room - interior - 1.webp",
+      "/images/rooms/room-1/Room - interior - 2.webp",
+      "/images/rooms/room-1/Room - interior - 3.webp",
+      "/images/rooms/room-1/Room - interior - 4.webp",
+      "/images/rooms/room-1/Balcony - 1.webp",
+      "/images/rooms/room-1/Balcony - 2.webp",
+      "/images/rooms/room-1/Washroom -1.webp",
+      "/images/rooms/room-1/Washroom -2.webp",
+      "/images/rooms/room-1/Washroom -3.webp",
+      "/images/rooms/room-1/Washroom -4.webp"
     ],
     size: "340 sq ft / 32 m²",
     guests: "2 Guests",
@@ -105,21 +105,21 @@ export const rooms: RoomData[] = [
     category: "Sunset Vista Deluxe Suite",
     price: 18999,
     memberPrice: 17200,
-    image: "/images/rooms/room-2/Room 2 Interior - 1.JPG",
+    image: "/images/rooms/room-2/Room 2 Interior - 1.webp",
     gallery: [
-      "/images/rooms/room-2/Room 2 Interior - 1.JPG",
-      "/images/rooms/room-2/Room 2 Interior - 2.JPG",
-      "/images/rooms/room-2/Room 2 Interior - 3.JPG",
-      "/images/rooms/room-2/Room 2 Interior - 4.JPG",
-      "/images/rooms/room-2/Room 2 Interior - 5.JPG",
-      "/images/rooms/room-2/Room 2 Balcony - 1.JPG",
-      "/images/rooms/room-2/Room 2 Balcony - 2.JPG",
-      "/images/rooms/room-2/Room 2 Balcony - 3.JPG",
-      "/images/rooms/room-2/Room 2 Balcony - 4.JPG",
-      "/images/rooms/room-2/Room 2 Washroom - 1.JPG",
-      "/images/rooms/room-2/Room 2 Washroom - 2.JPG",
-      "/images/rooms/room-2/Room 2 Washroom - 3.JPG",
-      "/images/rooms/room-2/Room 2 Washroom - 4.JPG"
+      "/images/rooms/room-2/Room 2 Interior - 1.webp",
+      "/images/rooms/room-2/Room 2 Interior - 2.webp",
+      "/images/rooms/room-2/Room 2 Interior - 3.webp",
+      "/images/rooms/room-2/Room 2 Interior - 4.webp",
+      "/images/rooms/room-2/Room 2 Interior - 5.webp",
+      "/images/rooms/room-2/Room 2 Balcony - 1.webp",
+      "/images/rooms/room-2/Room 2 Balcony - 2.webp",
+      "/images/rooms/room-2/Room 2 Balcony - 3.webp",
+      "/images/rooms/room-2/Room 2 Balcony - 4.webp",
+      "/images/rooms/room-2/Room 2 Washroom - 1.webp",
+      "/images/rooms/room-2/Room 2 Washroom - 2.webp",
+      "/images/rooms/room-2/Room 2 Washroom - 3.webp",
+      "/images/rooms/room-2/Room 2 Washroom - 4.webp"
     ],
     size: "310 sq ft / 29 m²",
     guests: "2 Guests",
@@ -139,17 +139,17 @@ export const rooms: RoomData[] = [
     category: "Upper Deck Deluxe Suite",
     price: 18999,
     memberPrice: 17200,
-    image: "/images/rooms/room-3/Room3 Interior - 1.JPG",
+    image: "/images/rooms/room-3/Room3 Interior - 1.webp",
     gallery: [
-      "/images/rooms/room-3/Room3 Interior - 1.JPG",
-      "/images/rooms/room-3/Room3 Interior - 2.JPG",
-      "/images/rooms/room-3/Room3 Interior - 4.JPG",
-      "/images/rooms/room-3/Room3 Balcony - 1.JPG",
-      "/images/rooms/room-3/Room3 Balcony - 2.JPG",
-      "/images/rooms/room-3/Room3 Washroom - 1.JPG",
-      "/images/rooms/room-3/Room3 Washroom - 2.JPG",
-      "/images/rooms/room-3/Room3 Washroom - 3.JPG",
-      "/images/rooms/room-3/Room3 Washroom - 4.JPG"
+      "/images/rooms/room-3/Room3 Interior - 1.webp",
+      "/images/rooms/room-3/Room3 Interior - 2.webp",
+      "/images/rooms/room-3/Room3 Interior - 4.webp",
+      "/images/rooms/room-3/Room3 Balcony - 1.webp",
+      "/images/rooms/room-3/Room3 Balcony - 2.webp",
+      "/images/rooms/room-3/Room3 Washroom - 1.webp",
+      "/images/rooms/room-3/Room3 Washroom - 2.webp",
+      "/images/rooms/room-3/Room3 Washroom - 3.webp",
+      "/images/rooms/room-3/Room3 Washroom - 4.webp"
     ],
     size: "325 sq ft / 30 m²",
     guests: "2 Guests",
@@ -169,24 +169,24 @@ export const rooms: RoomData[] = [
     category: "Signature Luxury Suite",
     price: 23999,
     memberPrice: 21500,
-    image: "/images/rooms/suite-room/Suite Room Interior - 1.JPG",
+    image: "/images/rooms/suite-room/Suite Room Interior - 1.webp",
     gallery: [
-      "/images/rooms/suite-room/Suite Room Interior - 1.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 2.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 3.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 4.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 5.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 6.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 7.JPG",
-      "/images/rooms/suite-room/Suite Room Interior - 8.JPG",
-      "/images/rooms/suite-room/Suite Room - 1.JPG",
-      "/images/rooms/suite-room/Suite Room - 2.JPG",
-      "/images/rooms/suite-room/Suite Room - 3.JPG",
-      "/images/rooms/suite-room/Suite Room Washroom - 1.JPG",
-      "/images/rooms/suite-room/Suite Room Washroom - 2.JPG",
-      "/images/rooms/suite-room/Suite Room Washroom - 3.JPG",
-      "/images/rooms/suite-room/Suite Room Washroom - 4.JPG",
-      "/images/rooms/suite-room/Suite Room Washroom - 5.JPG"
+      "/images/rooms/suite-room/Suite Room Interior - 1.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 2.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 3.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 4.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 5.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 6.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 7.webp",
+      "/images/rooms/suite-room/Suite Room Interior - 8.webp",
+      "/images/rooms/suite-room/Suite Room - 1.webp",
+      "/images/rooms/suite-room/Suite Room - 2.webp",
+      "/images/rooms/suite-room/Suite Room - 3.webp",
+      "/images/rooms/suite-room/Suite Room Washroom - 1.webp",
+      "/images/rooms/suite-room/Suite Room Washroom - 2.webp",
+      "/images/rooms/suite-room/Suite Room Washroom - 3.webp",
+      "/images/rooms/suite-room/Suite Room Washroom - 4.webp",
+      "/images/rooms/suite-room/Suite Room Washroom - 5.webp"
     ],
     size: "460 sq ft / 43 m²",
     guests: "3 Guests",
@@ -251,7 +251,7 @@ export const experiences = [
     id: "exp-speedboat",
     title: "Tehri Watersports & Speedboat Excursion",
     tag: "HIGH ADRENALINE · VIDEO",
-    image: "/images/hallway/cockpit.JPG",
+    image: "/images/hallway/cockpit.webp",
     video: "/media/showreel.mp4",
     duration: "Flexible Daily Excursion",
     price: "Included with Transfers",
@@ -259,60 +259,60 @@ export const experiences = [
     text: "Speedboat tender excursions exploring hidden fjord-like inlets across Tehri Lake.",
     isVideo: true,
     gallery: [
-      "/images/views/sunset-sailing.JPG",
-      "/images/views/lake-view.JPG",
-      "/images/hallway/cockpit.JPG"
+      "/images/views/sunset-sailing.webp",
+      "/images/views/lake-view.webp",
+      "/images/hallway/cockpit.webp"
     ]
   },
   {
     id: "exp-skydeck",
     title: "Stargazing & Skydeck Starlight Lounge",
     tag: "EVENING SANCTUARY · CAROUSEL",
-    image: "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.JPG",
+    image: "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.webp",
     duration: "Nightlong Anchorage",
     price: "Included in Stays & Charter",
     description: "Anchor in prime secluded waters beneath zero-light-pollution dark skies on our 360° open-air top skydeck equipped with stargazing telescopes.",
     text: "Anchor in prime seclusion with telescope stargazing under zero-light-pollution skies.",
     gallery: [
-      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.JPG",
-      "/images/Skydeck and Starlight Lounge/Sky deck & Starlight Lounge_1.JPG",
-      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_2.JPG",
-      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_3.JPG",
-      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_4.jpg",
-      "/images/Skydeck and Starlight Lounge/Top View.JPG"
+      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.webp",
+      "/images/Skydeck and Starlight Lounge/Sky deck & Starlight Lounge_1.webp",
+      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_2.webp",
+      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_3.webp",
+      "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_4.webp",
+      "/images/Skydeck and Starlight Lounge/Top View.webp"
     ]
   },
   {
     id: "exp-rooftop",
     title: "Rooftop Observation & Sunset High Tea",
     tag: "PANORAMIC VIEWS · CAROUSEL",
-    image: "/images/roof top/Rooftop - 1.JPG",
+    image: "/images/roof top/Rooftop - 1.webp",
     duration: "4:00 PM – 6:00 PM",
     price: "₹3,000 / person (Included in Stay)",
     description: "360-degree panoramic vantage point for Himalayan sunrise yoga, afternoon artisan teas, and golden hour views of Dobra Chanti Bridge.",
     text: "Panoramic open-air rooftop sun lounge for evening high tea and golden hour views.",
     gallery: [
-      "/images/roof top/Rooftop - 1.JPG",
-      "/images/roof top/Rooftop - 2.JPG",
-      "/images/roof top/rooftop-bottom-1.JPG",
-      "/images/roof top/rooftop-bottom-2.JPG",
-      "/images/roof top/rooftop-bottom-3.JPG",
-      "/images/roof top/rooftop-bottom-4.JPG"
+      "/images/roof top/Rooftop - 1.webp",
+      "/images/roof top/Rooftop - 2.webp",
+      "/images/roof top/rooftop-bottom-1.webp",
+      "/images/roof top/rooftop-bottom-2.webp",
+      "/images/roof top/rooftop-bottom-3.webp",
+      "/images/roof top/rooftop-bottom-4.webp"
     ]
   },
   {
     id: "exp-dining",
     title: "Private Chef & Wood-Fired Gastronomy",
     tag: "CULINARY JOURNEY",
-    image: "/images/dining/day.JPG",
+    image: "/images/dining/day.webp",
     duration: "Breakfast, Lunch & Dinner",
     price: "Customizable Menu Included",
     description: "A private candlelit feast on the water prepared by our dedicated on-board executive chef, pairing fresh Himalayan trout with mountain-foraged herbs.",
     text: "A bespoke candlelit dinner on the open water crafted by your private chef.",
     gallery: [
-      "/images/dining/day.JPG",
-      "/images/dining/night.JPG",
-      "/images/dining/breakfast.JPG"
+      "/images/dining/day.webp",
+      "/images/dining/night.webp",
+      "/images/dining/breakfast.webp"
     ]
   }
 ];
@@ -324,7 +324,7 @@ export const cuisines = [
     category: "Breakfast",
     description: "Finger millet breads served with local wild-mustard tempered potatoes and fresh churned butter.",
     price: 650,
-    image: "/images/dining/day.JPG"
+    image: "/images/dining/day.webp"
   },
   {
     id: "cuisine-2",
@@ -332,7 +332,7 @@ export const cuisines = [
     category: "Entrée",
     description: "Freshly caught trout marinated with mountain wild yellow mustard and grilled over wood-embers on the deck.",
     price: 1850,
-    image: "/images/dining/night.JPG"
+    image: "/images/dining/night.webp"
   },
   {
     id: "cuisine-3",
@@ -340,7 +340,7 @@ export const cuisines = [
     category: "Main Course",
     description: "Slow-cooked black gram gravy cooked in an iron kadhai, served with traditional hill wheat bread and ghee.",
     price: 1100,
-    image: "/images/rooms/suite-room/Suite Room Interior - 1.JPG"
+    image: "/images/rooms/suite-room/Suite Room Interior - 1.webp"
   },
   {
     id: "cuisine-4",
@@ -348,7 +348,7 @@ export const cuisines = [
     category: "Beverages",
     description: "Sweet, tangy syrup made from wild red rhododendron flowers, served with club soda, lemon, and fresh hill mint.",
     price: 350,
-    image: "/images/views/sunset-sailing.JPG"
+    image: "/images/views/sunset-sailing.webp"
   }
 ];
 
@@ -395,7 +395,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   // Skydeck & Starlight Lounge
   {
     id: "gal-skydeck-1",
-    src: "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.JPG",
+    src: "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge.webp",
     title: "Skydeck Starlight Lounge",
     category: "skydeck",
     categoryLabel: "Skydeck",
@@ -403,7 +403,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-skydeck-2",
-    src: "/images/Skydeck and Starlight Lounge/Top View.JPG",
+    src: "/images/Skydeck and Starlight Lounge/Top View.webp",
     title: "Skydeck Aerial Perspective",
     category: "skydeck",
     categoryLabel: "Skydeck",
@@ -411,7 +411,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-skydeck-3",
-    src: "/images/Skydeck and Starlight Lounge/Sky deck & Starlight Lounge_1.JPG",
+    src: "/images/Skydeck and Starlight Lounge/Sky deck & Starlight Lounge_1.webp",
     title: "Starlight Lounge Seating",
     category: "skydeck",
     categoryLabel: "Skydeck",
@@ -419,7 +419,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-skydeck-4",
-    src: "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_2.JPG",
+    src: "/images/Skydeck and Starlight Lounge/Sky Deck & Starlight Lounge_2.webp",
     title: "Sunset Skydeck Atmosphere",
     category: "skydeck",
     categoryLabel: "Skydeck",
@@ -428,7 +428,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   // Rooftop Collection
   {
     id: "gal-rooftop-1",
-    src: "/images/roof top/Rooftop - 1.JPG",
+    src: "/images/roof top/Rooftop - 1.webp",
     title: "Rooftop Sun Deck Lounge",
     category: "rooftop",
     categoryLabel: "Rooftop",
@@ -436,7 +436,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-rooftop-2",
-    src: "/images/roof top/Rooftop - 2.JPG",
+    src: "/images/roof top/Rooftop - 2.webp",
     title: "Rooftop Panoramic Vantage",
     category: "rooftop",
     categoryLabel: "Rooftop",
@@ -444,7 +444,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-rooftop-3",
-    src: "/images/roof top/rooftop-bottom-1.JPG",
+    src: "/images/roof top/rooftop-bottom-1.webp",
     title: "Rooftop Evening Setting",
     category: "rooftop",
     categoryLabel: "Rooftop",
@@ -453,7 +453,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   // Suites & Staterooms
   {
     id: "gal-suite-1",
-    src: "/images/rooms/suite-room/Suite Room Interior - 1.JPG",
+    src: "/images/rooms/suite-room/Suite Room Interior - 1.webp",
     title: "Presidential Lake Suite Salon",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -461,7 +461,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-suite-2",
-    src: "/images/rooms/suite-room/Suite Room Washroom - 1.JPG",
+    src: "/images/rooms/suite-room/Suite Room Washroom - 1.webp",
     title: "Panoramic Soaking Tub",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -469,7 +469,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-suite-3",
-    src: "/images/rooms/suite-room/Suite Room - 1.JPG",
+    src: "/images/rooms/suite-room/Suite Room - 1.webp",
     title: "Presidential Private Terrace",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -477,7 +477,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-room1-1",
-    src: "/images/rooms/room-1/Room - interior - 1.JPG",
+    src: "/images/rooms/room-1/Room - interior - 1.webp",
     title: "The Morning Dew Cabin",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -485,7 +485,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-room1-2",
-    src: "/images/rooms/room-1/Balcony - 1.JPG",
+    src: "/images/rooms/room-1/Balcony - 1.webp",
     title: "Morning Dew Private Deck",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -493,7 +493,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-room2-1",
-    src: "/images/rooms/room-2/Room 2 Interior - 1.JPG",
+    src: "/images/rooms/room-2/Room 2 Interior - 1.webp",
     title: "The Tehri Vista Cabin",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -501,7 +501,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-room3-1",
-    src: "/images/rooms/room-3/Room3 Interior - 1.JPG",
+    src: "/images/rooms/room-3/Room3 Interior - 1.webp",
     title: "The Azure Deck Cabin",
     category: "suites",
     categoryLabel: "Staterooms",
@@ -510,7 +510,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   // Dining & Lounges
   {
     id: "gal-dining-1",
-    src: "/images/dining/day.JPG",
+    src: "/images/dining/day.webp",
     title: "Floating Deck Table Service",
     category: "dining",
     categoryLabel: "Dining",
@@ -518,7 +518,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-dining-2",
-    src: "/images/dining/night.JPG",
+    src: "/images/dining/night.webp",
     title: "Candlelit Deck Gastronomy",
     category: "dining",
     categoryLabel: "Dining",
@@ -526,7 +526,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-lounge-1",
-    src: "/images/hallway/cockpit.JPG",
+    src: "/images/hallway/cockpit.webp",
     title: "Navigation Helm & Lounge",
     category: "dining",
     categoryLabel: "Lounges",
@@ -535,7 +535,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   // Views & Lake Sunsets
   {
     id: "gal-view-1",
-    src: "/images/views/sunset-sailing.JPG",
+    src: "/images/views/sunset-sailing.webp",
     title: "Speedboat at Golden Hour",
     category: "views",
     categoryLabel: "Views",
@@ -543,7 +543,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-view-2",
-    src: "/images/views/lake-view.JPG",
+    src: "/images/views/lake-view.webp",
     title: "Himalayan Gorge Stillness",
     category: "views",
     categoryLabel: "Views",
@@ -551,7 +551,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   },
   {
     id: "gal-view-3",
-    src: "/images/views/night-view.jpg",
+    src: "/images/views/night-view.webp",
     title: "Tehri Night Horizon",
     category: "views",
     categoryLabel: "Views",
