@@ -156,14 +156,15 @@ export function ThemedDatePicker({
               weekday:
                 "text-[10px] font-bold uppercase tracking-wider text-[#8C6747] text-center py-1",
               week: "grid grid-cols-7 gap-0.5",
-              day: "flex items-center justify-center h-9 w-9 mx-auto text-xs font-medium rounded-full transition-colors",
+              day: "flex items-center justify-center h-9 w-9 mx-auto text-xs font-medium rounded-full transition-colors text-[#1A0F0A]",
               day_button:
-                "w-9 h-9 rounded-full flex items-center justify-center cursor-pointer hover:bg-[#E6DCCE] text-[#1A0F0A] transition-colors",
+                "w-9 h-9 rounded-full flex items-center justify-center cursor-pointer hover:bg-[#E6DCCE] transition-colors",
               selected:
-                "!bg-[#1A0F0A] !text-white font-bold shadow-sm hover:!bg-[#2C1A10]",
-              today: "ring-1 ring-[#8C6747] font-bold text-[#8C6747]",
+                "[&>button]:!bg-[#1A0F0A] [&>button]:!text-white [&>button]:font-bold [&>button]:shadow-sm [&>button:hover]:!bg-[#2C1A10]",
+              today: "[&>button]:ring-1 [&>button]:ring-[#8C6747] [&>button]:font-bold [&>button]:text-[#8C6747]",
+              outside: "!invisible !pointer-events-none",
               disabled:
-                "!text-[#1A0F0A]/25 !cursor-not-allowed hover:!bg-transparent line-through decoration-[#1A0F0A]/15",
+                "[&>button]:!text-[#1A0F0A]/25 [&>button]:!cursor-not-allowed [&>button:hover]:!bg-transparent [&>button]:line-through [&>button]:decoration-[#1A0F0A]/15",
             }}
           />
 
