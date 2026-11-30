@@ -29,6 +29,21 @@ export async function createBooking(formData: FormData) {
 
   const { name, email, phone, checkIn, checkOut, guests, roomSlug, coupon, specialRequests } = parsed.data;
 
+  // Enforce today-onwards booking dates (never allow past dates)
+  const today = new Date();
+  today.setUTCHours(0, 0, 0, 0);
+  const checkInDate = new Date(checkIn);
+  const checkOutDate = new Date(checkOut);
+  if (isNaN(checkInDate.getTime()) || isNaN(checkOutDate.getTime())) {
+    return { ok: false, message: "Invalid check-in or check-out date." };
+  }
+  if (checkInDate < today) {
+    return { ok: false, message: "Check-in date cannot be in the past. Please select today or a future date." };
+  }
+  if (checkOutDate <= checkInDate) {
+    return { ok: false, message: "Check-out date must be at least 1 night after check-in." };
+  }
+
   const selectedRoom = rooms.find((r) => r.slug === roomSlug);
   if (!selectedRoom && roomSlug !== "whole-boat" && roomSlug !== "sunset-cruise") {
     return { ok: false, message: "The selected room was not found." };

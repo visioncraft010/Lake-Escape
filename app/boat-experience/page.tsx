@@ -18,6 +18,7 @@ import {
   ArrowRight
 } from "lucide-react";
 import { createBooking } from "@/actions/booking";
+import { ThemedDatePicker, getTodayDateString, getOffsetDateString } from "@/components/ThemedDatePicker";
 
 const specs = [
   { label: "Vessel Type", value: "Luxury Floating Catamaran" },
@@ -47,13 +48,14 @@ export default function BoatExperiencePage() {
   const router = useRouter();
   const [currentUser, setCurrentUser] = useState<{ id: string; name?: string; email?: string; phone?: string } | null>(null);
 
+  const todayStr = getTodayDateString();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
     charterType: "whole-boat",
-    checkIn: "2026-10-15",
-    checkOut: "2026-10-17",
+    checkIn: todayStr,
+    checkOut: getOffsetDateString(2),
     guests: "8",
     specialRequests: ""
   });
@@ -626,12 +628,18 @@ export default function BoatExperiencePage() {
                   <label className="block text-xs font-bold text-white uppercase tracking-wider mb-1.5">
                     Check-in Date
                   </label>
-                  <input
-                    type="date"
-                    required
+                  <ThemedDatePicker
                     value={formData.checkIn}
-                    onChange={(e) => setFormData(p => ({ ...p, checkIn: e.target.value }))}
-                    className="w-full bg-[#2C1A10] border border-white/30 rounded-xl px-4 py-3 text-xs text-white outline-none focus:border-white font-medium transition cursor-pointer [color-scheme:dark]"
+                    onChange={(val) =>
+                      setFormData((p) => ({
+                        ...p,
+                        checkIn: val,
+                        checkOut: val >= p.checkOut ? getOffsetDateString(1, val) : p.checkOut,
+                      }))
+                    }
+                    minDate={todayStr}
+                    variant="dark"
+                    aria-label="Check-in Date"
                   />
                 </div>
 
@@ -639,12 +647,12 @@ export default function BoatExperiencePage() {
                   <label className="block text-xs font-bold text-white uppercase tracking-wider mb-1.5">
                     Check-out Date
                   </label>
-                  <input
-                    type="date"
-                    required
+                  <ThemedDatePicker
                     value={formData.checkOut}
-                    onChange={(e) => setFormData(p => ({ ...p, checkOut: e.target.value }))}
-                    className="w-full bg-[#2C1A10] border border-white/30 rounded-xl px-4 py-3 text-xs text-white outline-none focus:border-white font-medium transition cursor-pointer [color-scheme:dark]"
+                    onChange={(val) => setFormData((p) => ({ ...p, checkOut: val }))}
+                    minDate={getOffsetDateString(1, formData.checkIn)}
+                    variant="dark"
+                    aria-label="Check-out Date"
                   />
                 </div>
 

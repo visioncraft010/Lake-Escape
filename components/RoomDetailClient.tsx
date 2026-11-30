@@ -13,6 +13,7 @@ import {
 import { RoomData } from "@/lib/data";
 import { formatCurrency, calculateNights } from "@/lib/utils";
 import { createBooking } from "@/actions/booking";
+import { ThemedDatePicker, getTodayDateString, getOffsetDateString } from "@/components/ThemedDatePicker";
 
 interface RoomDetailClientProps {
   room: RoomData;
@@ -27,9 +28,17 @@ export function RoomDetailClient({ room, allRooms }: RoomDetailClientProps) {
   // User session state
   const [currentUser, setCurrentUser] = useState<{ id: string; name?: string; email?: string; phone?: string } | null>(null);
 
-  // Booking states
-  const [checkIn, setCheckIn] = useState("2026-10-15");
-  const [checkOut, setCheckOut] = useState("2026-10-17");
+  // Booking states (default to today + 2 days)
+  const todayStr = getTodayDateString();
+  const [checkIn, setCheckIn] = useState(() => todayStr);
+  const [checkOut, setCheckOut] = useState(() => getOffsetDateString(2));
+
+  const handleCheckInChange = (val: string) => {
+    setCheckIn(val);
+    if (val >= checkOut) {
+      setCheckOut(getOffsetDateString(1, val));
+    }
+  };
   const [guestsCount, setGuestsCount] = useState(2);
   const [isSaved, setIsSaved] = useState(false);
 
@@ -264,20 +273,24 @@ export function RoomDetailClient({ room, allRooms }: RoomDetailClientProps) {
                 <div className="space-y-3 text-xs">
                   <div className="flex justify-between items-center">
                     <span className="text-[#5A3D2C] font-medium">Check In</span>
-                    <input
-                      type="date"
+                    <ThemedDatePicker
                       value={checkIn}
-                      onChange={(e) => setCheckIn(e.target.value)}
-                      className="font-bold text-[#1A0F0A] bg-[#F5EFEB] px-2.5 py-1 rounded-md border border-[#2C1A10]/10 outline-none cursor-pointer"
+                      onChange={handleCheckInChange}
+                      minDate={todayStr}
+                      variant="pill"
+                      align="right"
+                      aria-label="Check In Date"
                     />
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-[#5A3D2C] font-medium">Check Out</span>
-                    <input
-                      type="date"
+                    <ThemedDatePicker
                       value={checkOut}
-                      onChange={(e) => setCheckOut(e.target.value)}
-                      className="font-bold text-[#1A0F0A] bg-[#F5EFEB] px-2.5 py-1 rounded-md border border-[#2C1A10]/10 outline-none cursor-pointer"
+                      onChange={setCheckOut}
+                      minDate={getOffsetDateString(1, checkIn)}
+                      variant="pill"
+                      align="right"
+                      aria-label="Check Out Date"
                     />
                   </div>
                   <div className="flex justify-between items-center">
@@ -503,22 +516,27 @@ export function RoomDetailClient({ room, allRooms }: RoomDetailClientProps) {
                     <label className="text-[10px] uppercase tracking-wider font-bold text-[#8C6747] block">
                       Check-In
                     </label>
-                    <input
-                      type="date"
+                    <ThemedDatePicker
                       value={checkIn}
-                      onChange={(e) => setCheckIn(e.target.value)}
-                      className="w-full bg-transparent text-xs font-bold text-[#1A0F0A] outline-none mt-0.5 cursor-pointer"
+                      onChange={handleCheckInChange}
+                      minDate={todayStr}
+                      variant="minimal"
+                      className="mt-0.5"
+                      aria-label="Check-In Date"
                     />
                   </div>
                   <div className="p-3">
                     <label className="text-[10px] uppercase tracking-wider font-bold text-[#8C6747] block">
                       Check-Out
                     </label>
-                    <input
-                      type="date"
+                    <ThemedDatePicker
                       value={checkOut}
-                      onChange={(e) => setCheckOut(e.target.value)}
-                      className="w-full bg-transparent text-xs font-bold text-[#1A0F0A] outline-none mt-0.5 cursor-pointer"
+                      onChange={setCheckOut}
+                      minDate={getOffsetDateString(1, checkIn)}
+                      variant="minimal"
+                      align="right"
+                      className="mt-0.5"
+                      aria-label="Check-Out Date"
                     />
                   </div>
                 </div>

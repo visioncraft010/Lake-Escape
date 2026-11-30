@@ -7,6 +7,7 @@ import { formatCurrency } from "@/lib/utils";
 import { rooms } from "@/lib/data";
 import { createBooking } from "@/actions/booking";
 import { useLanguage } from "@/providers/LanguageProvider";
+import { ThemedDatePicker, getTodayDateString, getOffsetDateString, clampFutureDate } from "@/components/ThemedDatePicker";
 
 interface BookingWidgetProps {
   compact?: boolean;
@@ -24,9 +25,17 @@ export function BookingWidget({
   const router = useRouter();
   const searchParams = useSearchParams();
 
-  // Prefill state from search parameters
-  const [checkIn, setCheckIn] = useState("2026-08-14");
-  const [checkOut, setCheckOut] = useState("2026-08-16");
+  // Prefill state from search parameters (default to today + 2 days)
+  const todayStr = getTodayDateString();
+  const [checkIn, setCheckIn] = useState(() => todayStr);
+  const [checkOut, setCheckOut] = useState(() => getOffsetDateString(2));
+
+  const handleCheckInChange = (val: string) => {
+    setCheckIn(val);
+    if (val >= checkOut) {
+      setCheckOut(getOffsetDateString(1, val));
+    }
+  };
   const [guests, setGuests] = useState(2);
   const [localRoomSlug, setLocalRoomSlug] = useState("lake-view-suite");
   const [coupon, setCoupon] = useState("");
@@ -50,8 +59,15 @@ export function BookingWidget({
     const paramRoom = searchParams.get("room");
     const paramCoupon = searchParams.get("coupon");
 
-    if (paramIn) setCheckIn(paramIn);
-    if (paramOut) setCheckOut(paramOut);
+    if (paramIn) {
+      const clampedIn = clampFutureDate(paramIn);
+      setCheckIn(clampedIn);
+      if (paramOut) {
+        setCheckOut(clampFutureDate(paramOut, getOffsetDateString(1, clampedIn)));
+      }
+    } else if (paramOut) {
+      setCheckOut(clampFutureDate(paramOut, getOffsetDateString(1)));
+    }
     if (paramGuests) setGuests(Number(paramGuests) || 2);
     if (paramRoom) setRoomSlug(paramRoom);
     if (paramCoupon) setCoupon(paramCoupon);
@@ -236,20 +252,23 @@ export function BookingWidget({
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="space-y-1.5">
               <span className="font-sans text-[8px] font-bold uppercase tracking-[0.2em] text-cream/40">{t.booking.checkin}</span>
-              <input
-                className="w-full border-b border-white/10 bg-transparent font-sans text-xs outline-none text-cream p-0 pb-1 focus:border-gold transition-colors"
-                type="date"
+              <ThemedDatePicker
                 value={checkIn}
-                onChange={(e) => setCheckIn(e.target.value)}
+                onChange={handleCheckInChange}
+                minDate={todayStr}
+                variant="dark"
+                aria-label={t.booking.checkin}
               />
             </div>
             <div className="space-y-1.5">
               <span className="font-sans text-[8px] font-bold uppercase tracking-[0.2em] text-cream/40">{t.booking.checkout}</span>
-              <input
-                className="w-full border-b border-white/10 bg-transparent font-sans text-xs outline-none text-cream p-0 pb-1 focus:border-gold transition-colors"
-                type="date"
+              <ThemedDatePicker
                 value={checkOut}
-                onChange={(e) => setCheckOut(e.target.value)}
+                onChange={setCheckOut}
+                minDate={getOffsetDateString(1, checkIn)}
+                variant="dark"
+                align="right"
+                aria-label={t.booking.checkout}
               />
             </div>
           </div>

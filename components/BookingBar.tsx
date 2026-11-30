@@ -4,13 +4,22 @@ import React, { useState, useEffect } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import { Calendar, Users, Home, ArrowRight, ChevronUp, ChevronDown } from "lucide-react";
 import { rooms } from "@/lib/data";
+import { ThemedDatePicker, getTodayDateString, getOffsetDateString } from "@/components/ThemedDatePicker";
 
 export function BookingBar() {
   const router = useRouter();
   const pathname = usePathname();
 
-  const [checkIn, setCheckIn] = useState("2026-10-15");
-  const [checkOut, setCheckOut] = useState("2026-10-17");
+  const todayStr = getTodayDateString();
+  const [checkIn, setCheckIn] = useState(() => todayStr);
+  const [checkOut, setCheckOut] = useState(() => getOffsetDateString(2));
+
+  const handleCheckInChange = (val: string) => {
+    setCheckIn(val);
+    if (val >= checkOut) {
+      setCheckOut(getOffsetDateString(1, val));
+    }
+  };
   const [guests, setGuests] = useState(2);
   const [selectedRoom, setSelectedRoom] = useState("lake-view-suite");
   const [isVisible, setIsVisible] = useState(false);
@@ -122,11 +131,14 @@ export function BookingBar() {
             <Calendar size={11} />
             <span>Check In</span>
           </label>
-          <input
-            type="date"
+          <ThemedDatePicker
             value={checkIn}
-            onChange={(e) => setCheckIn(e.target.value)}
-            className="w-full bg-transparent text-xs font-semibold text-[#1A0F0A] outline-none cursor-pointer mt-0.5"
+            onChange={handleCheckInChange}
+            minDate={todayStr}
+            variant="minimal"
+            openDirection="up"
+            className="mt-0.5"
+            aria-label="Check In Date"
           />
         </div>
 
@@ -136,11 +148,14 @@ export function BookingBar() {
             <Calendar size={11} />
             <span>Check Out</span>
           </label>
-          <input
-            type="date"
+          <ThemedDatePicker
             value={checkOut}
-            onChange={(e) => setCheckOut(e.target.value)}
-            className="w-full bg-transparent text-xs font-semibold text-[#1A0F0A] outline-none cursor-pointer mt-0.5"
+            onChange={setCheckOut}
+            minDate={getOffsetDateString(1, checkIn)}
+            variant="minimal"
+            openDirection="up"
+            className="mt-0.5"
+            aria-label="Check Out Date"
           />
         </div>
 

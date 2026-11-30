@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import { MessageSquare, Calendar, Users, Home, Mail, User, Phone } from "lucide-react";
 import { rooms } from "@/lib/data";
 import { useLanguage } from "@/providers/LanguageProvider";
+import { ThemedDatePicker, getTodayDateString, getOffsetDateString } from "@/components/ThemedDatePicker";
 
 interface ContactFormInput {
   name: string;
@@ -21,12 +22,17 @@ export function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
-  const { register, handleSubmit, reset } = useForm<ContactFormInput>({
+  const todayStr = getTodayDateString();
+  const { register, handleSubmit, reset, watch, setValue } = useForm<ContactFormInput>({
     defaultValues: {
       guests: 2,
-      room: "lake-view-suite"
+      room: "lake-view-suite",
+      checkIn: todayStr,
+      checkOut: getOffsetDateString(2),
     }
   });
+  const checkInVal = watch("checkIn");
+  const checkOutVal = watch("checkOut");
 
   const onSubmit = async (data: ContactFormInput) => {
     setIsSubmitting(true);
@@ -198,22 +204,30 @@ export function ContactSection() {
                     <label className="font-poppins text-[9px] font-bold uppercase tracking-wider text-matte-black/60 flex items-center gap-1.5">
                       <Calendar size={11} className="text-olive" /> {t.booking.checkin}
                     </label>
-                    <input
-                      type="date"
-                      required
-                      {...register("checkIn")}
-                      className="w-full rounded-[6px] border border-matte-black/10 bg-white/70 px-3 py-2.5 font-sans text-xs outline-none focus:border-olive text-matte-black"
+                    <ThemedDatePicker
+                      value={checkInVal}
+                      onChange={(val) => {
+                        setValue("checkIn", val);
+                        if (!checkOutVal || val >= checkOutVal) {
+                          setValue("checkOut", getOffsetDateString(1, val));
+                        }
+                      }}
+                      minDate={todayStr}
+                      variant="light"
+                      aria-label={t.booking.checkin}
                     />
                   </div>
                   <div className="space-y-1">
                     <label className="font-poppins text-[9px] font-bold uppercase tracking-wider text-matte-black/60 flex items-center gap-1.5">
                       <Calendar size={11} className="text-olive" /> {t.booking.checkout}
                     </label>
-                    <input
-                      type="date"
-                      required
-                      {...register("checkOut")}
-                      className="w-full rounded-[6px] border border-matte-black/10 bg-white/70 px-3 py-2.5 font-sans text-xs outline-none focus:border-olive text-matte-black"
+                    <ThemedDatePicker
+                      value={checkOutVal}
+                      onChange={(val) => setValue("checkOut", val)}
+                      minDate={getOffsetDateString(1, checkInVal || todayStr)}
+                      variant="light"
+                      align="right"
+                      aria-label={t.booking.checkout}
                     />
                   </div>
                 </div>
