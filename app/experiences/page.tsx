@@ -57,7 +57,7 @@ export default function ExperiencesPage() {
             {/* Left Video Player Preview */}
             <div className="lg:col-span-7 relative aspect-video rounded-2xl overflow-hidden bg-black border border-white/20 shadow-2xl group anim-entry-left">
               <video
-                src="/media/speedboat-adventure.mp4"
+                src="/media/showreel.mp4"
                 playsInline
                 autoPlay
                 muted
@@ -70,7 +70,7 @@ export default function ExperiencesPage() {
               <button
                 onClick={() => openLightbox([
                   {
-                    src: "/media/speedboat-adventure.mp4",
+                    src: "/media/showreel.mp4",
                     title: "Tehri Speedboat Adventure Excursion",
                     category: "Video Excursion",
                     type: "video",
@@ -118,7 +118,7 @@ export default function ExperiencesPage() {
                 <button
                   onClick={() => openLightbox([
                     {
-                      src: "/media/speedboat-adventure.mp4",
+                      src: "/media/showreel.mp4",
                       title: "Tehri Speedboat Adventure Excursion",
                       category: "Video Excursion",
                       type: "video",

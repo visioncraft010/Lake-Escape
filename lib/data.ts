@@ -2,7 +2,7 @@ export const media = {
   heroVideoDesktop: "/media/hero-desktop-compressed.mp4",
   heroVideoMobile: "/media/hero-mobile-compressed.mp4",
   heroVideoFallback: "/media/header-video-1.mp4",
-  speedboatVideo: "/media/speedboat-adventure.mp4",
+  speedboatVideo: "/media/showreel.mp4",
   boatOne: "/images/rooms/suite-room/Suite Room Interior - 1.JPG",
   boatTwo: "/images/rooftop/Rooftop - 1.JPG",
   sunset: "/images/views/sunset-sailing.JPG",
@@ -252,7 +252,7 @@ export const experiences = [
     title: "Tehri Watersports & Speedboat Excursion",
     tag: "HIGH ADRENALINE · VIDEO",
     image: "/images/hallway/cockpit.JPG",
-    video: "/media/speedboat-adventure.mp4",
+    video: "/media/showreel.mp4",
     duration: "Flexible Daily Excursion",
     price: "Included with Transfers",
     description: "Experience the thrill of private high-speed launch navigation across the deep blue waters of Tehri Lake, cruising through dramatic mountain gorges.",
@@ -385,7 +385,7 @@ export const galleryPhotos: GalleryPhotoItem[] = [
   // Speedboat Video
   {
     id: "gal-video-1",
-    src: "/media/speedboat-adventure.mp4",
+    src: "/media/showreel.mp4",
     title: "Tehri Speedboat Excursion",
     category: "video",
     categoryLabel: "Video Excursion",
